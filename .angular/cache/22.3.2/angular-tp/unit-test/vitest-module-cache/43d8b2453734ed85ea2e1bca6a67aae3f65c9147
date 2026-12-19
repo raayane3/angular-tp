@@ -1,0 +1,38 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-VHY3LB2Q.js", {"importedNames":["NotFound","routes"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-XQYRYA5B.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter","Router"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/testing.mjs", {"importedNames":["RouterTestingHarness"]});
+
+
+
+// src/app/components/not-found/not-found.spec.ts
+
+
+
+describe("NotFound", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_3__.TestBed.configureTestingModule({
+			imports: [__vite_ssr_import_0__.NotFound],
+			providers: [(0,__vite_ssr_import_4__.provideRouter)((0,__vite_ssr_import_0__.routes))]
+		}).compileComponents();
+	});
+	it("should show the bad URL", async () => {
+		const harness = await __vite_ssr_import_5__.RouterTestingHarness.create();
+		await harness.navigateByUrl("/this-does-not-exist", (0,__vite_ssr_import_0__.NotFound));
+		expect(harness.routeNativeElement?.textContent).toContain("/this-does-not-exist");
+	});
+	it("should go back to /products when the button is clicked", async () => {
+		const harness = await __vite_ssr_import_5__.RouterTestingHarness.create();
+		await harness.navigateByUrl("/oops", (0,__vite_ssr_import_0__.NotFound));
+		harness.routeNativeElement?.querySelector("button")?.click();
+		await harness.fixture.whenStable();
+		expect(__vite_ssr_import_3__.TestBed.inject((0,__vite_ssr_import_4__.Router)).url).toBe("/products");
+	});
+});
+//# debugId=44078b46-53e6-5841-9ecc-745712ac78a9
+//# sourceMappingURL=spec-app-components-not-found-not-found.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL3JheWVuL09uZURyaXZlL0J1cmVhdS9hbmdsdWFyIHRwIHNsYWhlZGRpbmUvc3JjL2FwcC9jb21wb25lbnRzL25vdC1mb3VuZC9ub3QtZm91bmQuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIl0se30sIi9jaHVuay1WSFkzTEIyUS5qcyIsIi9jaHVuay1YUVlSWUE1Qi5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL3JvdXRlci9mZXNtMjAyMi90ZXN0aW5nLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;;AAAA;AACA;AACA;;;;;;;;AAIA,SAAS,kBAAkB;CACzB,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,8BAAQ;GAClB,WAAW,CAAC,2CAAc,6BAAM,CAAC;EACnC,CAAC,EAAE,kBAAkB;CACvB,CAAC;CAED,GAAG,2BAA2B,YAAY;EACxC,MAAM,UAAU,MAAM,2CAAqB,OAAO;EAClD,MAAM,QAAQ,cAAc,2BAAwB,+BAAQ;EAC5D,OAAO,QAAQ,oBAAoB,WAAW,EAAE,UAAU,sBAAsB;CAClF,CAAC;CAED,GAAG,0DAA0D,YAAY;EACvE,MAAM,UAAU,MAAM,2CAAqB,OAAO;EAClD,MAAM,QAAQ,cAAc,YAAS,+BAAQ;EAC7C,QAAQ,oBAAoB,cAAc,QAAQ,GAAG,MAAM;EAC3D,MAAM,QAAQ,QAAQ,WAAW;EACjC,OAAO,8BAAQ,UAAO,6BAAM,EAAE,GAAG,EAAE,KAAK,WAAW;CACrD,CAAC;AACH,CAAC","names":[],"ignoreList":[],"sources":["not-found.spec.ts"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\nimport { provideRouter, Router } from '@angular/router';\nimport { RouterTestingHarness } from '@angular/router/testing';\nimport { NotFound } from './not-found';\nimport { routes } from '../../app.routes';\n\ndescribe('NotFound', () => {\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [NotFound],\n      providers: [provideRouter(routes)],\n    }).compileComponents();\n  });\n\n  it('should show the bad URL', async () => {\n    const harness = await RouterTestingHarness.create();\n    await harness.navigateByUrl('/this-does-not-exist', NotFound);\n    expect(harness.routeNativeElement?.textContent).toContain('/this-does-not-exist');\n  });\n\n  it('should go back to /products when the button is clicked', async () => {\n    const harness = await RouterTestingHarness.create();\n    await harness.navigateByUrl('/oops', NotFound);\n    harness.routeNativeElement?.querySelector('button')?.click();\n    await harness.fixture.whenStable();\n    expect(TestBed.inject(Router).url).toBe('/products');\n  });\n});\n"],"file":"/src/app/components/not-found/not-found.spec.ts"}

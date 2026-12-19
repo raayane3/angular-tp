@@ -1,0 +1,176 @@
+__vite_ssr_exportName__("NotFound", () => { try { return NotFound } catch {} });
+__vite_ssr_exportName__("routes", () => { try { return routes } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-XQYRYA5B.js", {"importedNames":["About"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","inject"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["Router","RouterLink"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/components/not-found/not-found.ts
+
+
+
+var NotFound = class _NotFound {
+  router = (0,__vite_ssr_import_1__.inject)((0,__vite_ssr_import_2__.Router));
+  // The URL the user tried to open (e.g. "/abc")
+  badUrl = this.router.url;
+  static \u0275fac = function NotFound_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _NotFound)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_3__.\u0275\u0275defineComponent({ type: _NotFound, selectors: [["app-not-found"]], decls: 12, vars: 1, consts: [[1, "not-found"], ["type", "button", "routerLink", "/products"]], template: function NotFound_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_3__.\u0275\u0275elementStart(0, "section", 0)(1, "h1");
+      __vite_ssr_import_3__.\u0275\u0275text(2, "404");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(3, "h2");
+      __vite_ssr_import_3__.\u0275\u0275text(4, "Page not found");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(5, "p");
+      __vite_ssr_import_3__.\u0275\u0275text(6, " The page ");
+      __vite_ssr_import_3__.\u0275\u0275elementStart(7, "code");
+      __vite_ssr_import_3__.\u0275\u0275text(8);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275text(9, " does not exist. ");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(10, "button", 1);
+      __vite_ssr_import_3__.\u0275\u0275text(11, "Back to products");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_3__.\u0275\u0275advance(8);
+      __vite_ssr_import_3__.\u0275\u0275textInterpolate(ctx.badUrl);
+    }
+  }, dependencies: [__vite_ssr_import_2__.RouterLink], styles: ["\n.not-found[_ngcontent-%COMP%] {\n  text-align: center;\n  margin-top: 60px;\n}\nh1[_ngcontent-%COMP%] {\n  font-size: 5rem;\n  margin: 0;\n  color: #e53935;\n}\ncode[_ngcontent-%COMP%] {\n  background: #f4f4f8;\n  padding: 2px 8px;\n  border-radius: 4px;\n  color: #e53935;\n}\nbutton[_ngcontent-%COMP%] {\n  margin-top: 16px;\n  padding: 10px 20px;\n  border: none;\n  border-radius: 6px;\n  background: #4caf50;\n  color: #fff;\n  font-size: 1rem;\n  cursor: pointer;\n}\nbutton[_ngcontent-%COMP%]:hover {\n  background: #43a047;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_3__.\u0275setClassMetadata(NotFound, [{
+    type: __vite_ssr_import_1__.Component,
+    args: [{ imports: [__vite_ssr_import_2__.RouterLink], selector: "app-not-found", template: '<section class="not-found">\n  <h1>404</h1>\n  <h2>Page not found</h2>\n  <p>\n    The page <code>{{ badUrl }}</code> does not exist.\n  </p>\n  <button type="button" routerLink="/products">Back to products</button>\n</section>\n', styles: ["/* src/app/components/not-found/not-found.css */\n.not-found {\n  text-align: center;\n  margin-top: 60px;\n}\nh1 {\n  font-size: 5rem;\n  margin: 0;\n  color: #e53935;\n}\ncode {\n  background: #f4f4f8;\n  padding: 2px 8px;\n  border-radius: 4px;\n  color: #e53935;\n}\nbutton {\n  margin-top: 16px;\n  padding: 10px 20px;\n  border: none;\n  border-radius: 6px;\n  background: #4caf50;\n  color: #fff;\n  font-size: 1rem;\n  cursor: pointer;\n}\nbutton:hover {\n  background: #43a047;\n}\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_3__.\u0275setClassDebugInfo(NotFound, { className: "NotFound", filePath: "src/app/components/not-found/not-found.ts", lineNumber: 10 });
+})();
+
+// src/app/components/home/home.ts
+
+
+var Home = class _Home {
+  static \u0275fac = function Home_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Home)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_5__.\u0275\u0275defineComponent({ type: _Home, selectors: [["app-home"]], decls: 7, vars: 0, template: function Home_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_5__.\u0275\u0275domElementStart(0, "h1");
+      __vite_ssr_import_5__.\u0275\u0275text(1, "Welcome");
+      __vite_ssr_import_5__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_5__.\u0275\u0275domElementStart(2, "p");
+      __vite_ssr_import_5__.\u0275\u0275text(3, "This is the home page. Click ");
+      __vite_ssr_import_5__.\u0275\u0275domElementStart(4, "strong");
+      __vite_ssr_import_5__.\u0275\u0275text(5, "About");
+      __vite_ssr_import_5__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_5__.\u0275\u0275text(6, " in the navbar to see the about page.");
+      __vite_ssr_import_5__.\u0275\u0275domElementEnd();
+    }
+  }, encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.\u0275setClassMetadata(Home, [{
+    type: __vite_ssr_import_4__.Component,
+    args: [{ imports: [], selector: "app-home", template: "<h1>Welcome</h1>\n<p>This is the home page. Click <strong>About</strong> in the navbar to see the about page.</p>\n", styles: ["/* src/app/components/home/home.css */\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.\u0275setClassDebugInfo(Home, { className: "Home", filePath: "src/app/components/home/home.ts", lineNumber: 9 });
+})();
+
+// src/app/components/products/products.ts
+
+
+
+var _c0 = (a0) => ["/products", a0, "edit"];
+var _forTrack0 = ($index, $item) => $item.id;
+function Products_For_4_Template(rf, ctx) {
+  if (rf & 1) {
+    __vite_ssr_import_8__.\u0275\u0275elementStart(0, "li");
+    __vite_ssr_import_8__.\u0275\u0275text(1);
+    __vite_ssr_import_8__.\u0275\u0275elementStart(2, "a", 0);
+    __vite_ssr_import_8__.\u0275\u0275text(3, "Edit");
+    __vite_ssr_import_8__.\u0275\u0275elementEnd()();
+  };
+  if (rf & 2) {
+    const p_r1 = ctx.$implicit;
+    __vite_ssr_import_8__.\u0275\u0275advance();
+    __vite_ssr_import_8__.\u0275\u0275textInterpolate1(" ", p_r1.name, " \u2014 ");
+    __vite_ssr_import_8__.\u0275\u0275advance();
+    __vite_ssr_import_8__.\u0275\u0275property("routerLink", __vite_ssr_import_8__.\u0275\u0275pureFunction1(2, _c0, p_r1.id));
+  }
+}
+var Products = class _Products {
+  products = [
+    { id: 1, name: "Laptop" },
+    { id: 2, name: "Phone" },
+    { id: 3, name: "Headphones" }
+  ];
+  static \u0275fac = function Products_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Products)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_8__.\u0275\u0275defineComponent({ type: _Products, selectors: [["app-products"]], decls: 5, vars: 0, consts: [[3, "routerLink"]], template: function Products_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_8__.\u0275\u0275elementStart(0, "h1");
+      __vite_ssr_import_8__.\u0275\u0275text(1, "Products");
+      __vite_ssr_import_8__.\u0275\u0275elementEnd();
+      __vite_ssr_import_8__.\u0275\u0275elementStart(2, "ul");
+      __vite_ssr_import_8__.\u0275\u0275repeaterCreate(3, Products_For_4_Template, 4, 4, "li", null, _forTrack0);
+      __vite_ssr_import_8__.\u0275\u0275elementEnd();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_8__.\u0275\u0275advance(3);
+      __vite_ssr_import_8__.\u0275\u0275repeater(ctx.products);
+    }
+  }, dependencies: [__vite_ssr_import_7__.RouterLink], encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.\u0275setClassMetadata(Products, [{
+    type: __vite_ssr_import_6__.Component,
+    args: [{ imports: [__vite_ssr_import_7__.RouterLink], selector: "app-products", template: `<h1>Products</h1>
+<ul>
+  @for (p of products; track p.id) {
+    <li>
+      {{ p.name }} \u2014 <a [routerLink]="['/products', p.id, 'edit']">Edit</a>
+    </li>
+  }
+</ul>
+`, styles: ["/* src/app/components/products/products.css */\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.\u0275setClassDebugInfo(Products, { className: "Products", filePath: "src/app/components/products/products.ts", lineNumber: 10 });
+})();
+
+// src/app/app.routes.ts
+var routes = [
+  { path: "", component: Home },
+  { path: "products", component: Products },
+  {
+    path: "products/:id/edit",
+    // Lazy loading: ProductEdit is NOT in main.js. Its code is downloaded
+    // only the first time the user opens this route.
+    loadComponent: () => __vite_ssr_dynamic_import__("/chunk-2T4RNULA.js").then((m) => m.ProductEdit)
+  },
+  { path: "about", component: __vite_ssr_import_0__.About },
+  // Must stay LAST: any unknown URL shows the 404 page
+  { path: "**", component: NotFound }
+];
+
+
+//# debugId=cd1ff900-e718-5145-90b1-60b3e312f8ef
+//# sourceMappingURL=chunk-VHY3LB2Q.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL3JheWVuL09uZURyaXZlL0J1cmVhdS9hbmdsdWFyIHRwIHNsYWhlZGRpbmUvY2h1bmstVkhZM0xCMlEuanMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3IiwiOCIsIjkiXSxbIjEwIl0sWyI3IiwiOCIsIjkiLCIxMCJdLHt9LCIvY2h1bmstWFFZUllBNUIuanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL3JvdXRlci9mZXNtMjAyMi9yb3V0ZXIubWpzIiwiL2NodW5rLTJUNFJOVUxBLmpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;;AAAA;AACA;;ACDA;;ACAA;AACA;;;;;;;;AFQM,IAAO,WAAP,MAAO,UAAQ;EACF,SAAS,oCAAO,6BAAM;;EAGpB,SAAS,KAAK,OAAO;;qCAJ7B,WAAQ;EAAA;+FAAR,WAAQ;AAAA;AGTrB,sEAA2B;AACrB;AAAG;AACP;AAAI;AAAc;AAClB;AACE;AAAS;AAAM;AAAY;AAAQ;AACrC;AACA;AAA6C;AAAgB,qDAAS;;;AAFrD;AAAA;;oBHAP,gCAAU;;;kGAKT,UAAQ;UANpB;sBACU,CAAC,gCAAU,GAAC,UACX,iBAAe;;;;mGAId,UAAQ;AAAA;;;;;ACDf,IAAO,OAAP,MAAO,MAAI;;qCAAJ,OAAI;EAAA;+FAAJ,OAAI;AAAA;AGRjB;AAAI;AAAO;AACX;AAAG;AAA6B;AAAQ;AAAK;AAAU;AAAoC;;;;;kGHO9E,MAAI;UANhBA;sBACU,IAAE,UACD,YAAU;;;;mGAIT,MAAI;AAAA;;;;;;;;;;AILb;AACE;AAAe;AAA8C;AAAI,mDAAI;;;;AAArE;AAAA;AAAkB;AAAA;;;AHKlB,IAAO,WAAP,MAAO,UAAQ;EACA,WAAW;IAC5B,EAAE,IAAI,GAAG,MAAM,SAAQ;IACvB,EAAE,IAAI,GAAG,MAAM,QAAO;IACtB,EAAE,IAAI,GAAG,MAAM,aAAY;;;qCAJlB,WAAQ;EAAA;+FAAR,WAAQ;AAAA;AGTrB;AAAI;AAAQ;AACZ;AACE;AAKF;;;AALE;AAAA;;oBHEUC,gCAAU;;;kGAKT,UAAQ;UANpBD;sBACU,CAACC,gCAAU,GAAC,UACX,gBAAc;;;;;;;;GAAA;;;;mGAIb,UAAQ;AAAA;;;AIHd,IAAM,SAAiB;AAAA,EAC5B,EAAE,MAAM,IAAI,WAAW,KAAK;AAAA,EAC5B,EAAE,MAAM,YAAY,WAAW,SAAS;AAAA,EACxC;AAAA,IACE,MAAM;AAAA;AAAA;AAAA,IAGN,eAAe,MACb,4BAAO,qBAAwC,KAAE,EAAK,CAAC,MAAM,YAAE;AAAW,EAC9E;AAAA,EACA,EAAE,MAAM,SAAS,WAAW,4BAAM;AAAA;AAAA,EAElC,EAAE,MAAM,MAAM,WAAW,SAAS;AACpC","names":["Component","RouterLink"],"ignoreList":[],"sources":["src/app/components/not-found/not-found.ts","src/app/components/home/home.ts","src/app/components/products/products.ts","src/app/components/not-found/not-found.html","src/app/components/home/home.html","src/app/components/products/products.html","src/app/app.routes.ts"],"sourcesContent":["import { Component, inject } from '@angular/core';\nimport { Router, RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-not-found',\n  styleUrl: './not-found.css',\n  templateUrl: './not-found.html',\n})\nexport class NotFound {\n  private readonly router = inject(Router);\n\n  // The URL the user tried to open (e.g. \"/abc\")\n  protected readonly badUrl = this.router.url;\n}\n","import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-home',\n  styleUrl: './home.css',\n  templateUrl: './home.html',\n})\nexport class Home {}\n","import { Component } from '@angular/core';\nimport { RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-products',\n  styleUrl: './products.css',\n  templateUrl: './products.html',\n})\nexport class Products {\n  protected readonly products = [\n    { id: 1, name: 'Laptop' },\n    { id: 2, name: 'Phone' },\n    { id: 3, name: 'Headphones' },\n  ];\n}\n","<section class=\"not-found\">\n  <h1>404</h1>\n  <h2>Page not found</h2>\n  <p>\n    The page <code>{{ badUrl }}</code> does not exist.\n  </p>\n  <button type=\"button\" routerLink=\"/products\">Back to products</button>\n</section>\n","<h1>Welcome</h1>\n<p>This is the home page. Click <strong>About</strong> in the navbar to see the about page.</p>\n","<h1>Products</h1>\n<ul>\n  @for (p of products; track p.id) {\n    <li>\n      {{ p.name }} — <a [routerLink]=\"['/products', p.id, 'edit']\">Edit</a>\n    </li>\n  }\n</ul>\n","import { Routes } from '@angular/router';\nimport { Home } from './components/home/home';\nimport { About } from './components/about/about';\nimport { Products } from './components/products/products';\nimport { NotFound } from './components/not-found/not-found';\n\nexport const routes: Routes = [\n  { path: '', component: Home },\n  { path: 'products', component: Products },\n  {\n    path: 'products/:id/edit',\n    // Lazy loading: ProductEdit is NOT in main.js. Its code is downloaded\n    // only the first time the user opens this route.\n    loadComponent: () =>\n      import('./components/product-edit/product-edit').then((m) => m.ProductEdit),\n  },\n  { path: 'about', component: About },\n  // Must stay LAST: any unknown URL shows the 404 page\n  { path: '**', component: NotFound },\n];\n"],"file":"/chunk-VHY3LB2Q.js"}

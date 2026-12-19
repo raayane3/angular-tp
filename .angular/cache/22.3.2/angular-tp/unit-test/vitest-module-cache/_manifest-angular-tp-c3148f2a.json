@@ -1,0 +1,32 @@
+{
+  "name": "angular-tp",
+  "root": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine",
+  "modules": {
+    "client": {
+      "/init-compiler.js": "29ad786e570a0354c7c93d17c344562121f81180",
+      "/init-testbed.js": "3f399f5ecfb6a570c9bf6ac44cc97b6e9f0f0352",
+      "/chunk-CGZBV6BD.js": "f1a22991aaf0ef38f708a63a0d589fa1aa09532c",
+      "/vitest-mock-patch.js": "0a06d1bcc3e067dbfdb42dc6d81815fe96276cda",
+      "/src/app/app.spec.ts": "aa0441be40dbbbb3712973ba4317915db618febc",
+      "/src/app/components/about/about.spec.ts": "a1f7d5dfc29ab609c16912c19fe470fa1fd308b1",
+      "/chunk-DYIXPU3A.js": "7c45f44927988455ef5140a883207f4d814d3acb",
+      "/src/app/components/not-found/not-found.spec.ts": "ee63702264ed4eaac25cf9ed8d7ead6db588346d",
+      "/chunk-XQYRYA5B.js": "30b0c49f155fc706f38de7994583771ce6891551",
+      "/chunk-K5KTBM7G.js": "8657e4355f824fca6807d8ddd9bd7f21955ac8db",
+      "/chunk-VHY3LB2Q.js": "2b984e04ba297ae9f8cc95fccc46f6ec66cdad81",
+      "/chunk-MNH7XN6P.js": "a0161f592ccb5d529fedb0673a281d34e8e5c976",
+      "/chunk-HMTMYMRQ.js": "4a2035a155f2481563a0e6325801257dd4a9c270"
+    }
+  },
+  "externalized": {
+    "client": {
+      "/node_modules/@angular/compiler/fesm2022/compiler.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/compiler/fesm2022/compiler.mjs",
+      "/node_modules/@angular/core/fesm2022/core.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/core/fesm2022/core.mjs",
+      "/node_modules/@angular/core/fesm2022/testing.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/core/fesm2022/testing.mjs",
+      "/node_modules/@angular/platform-browser/fesm2022/testing.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/platform-browser/fesm2022/testing.mjs",
+      "/node_modules/@angular/common/fesm2022/common.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/common/fesm2022/common.mjs",
+      "/node_modules/@angular/router/fesm2022/router.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/router/fesm2022/router.mjs",
+      "/node_modules/@angular/router/fesm2022/testing.mjs": "C:/Users/rayen/OneDrive/Bureau/angluar tp slaheddine/node_modules/@angular/router/fesm2022/testing.mjs"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+__vite_ssr_exportName__("About", () => { try { return About } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/components/about/about.ts
+
+
+function About_For_11_Template(rf, ctx) {
+  if (rf & 1) {
+    __vite_ssr_import_1__.\u0275\u0275domElementStart(0, "li");
+    __vite_ssr_import_1__.\u0275\u0275text(1);
+    __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+  };
+  if (rf & 2) {
+    const author_r1 = ctx.$implicit;
+    __vite_ssr_import_1__.\u0275\u0275advance();
+    __vite_ssr_import_1__.\u0275\u0275textInterpolate(author_r1);
+  }
+}
+var About = class _About {
+  projectName = "Angular TP";
+  authors = ["Rayen ben Abdelhamid"];
+  static \u0275fac = function About_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _About)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_1__.\u0275\u0275defineComponent({ type: _About, selectors: [["app-about"]], decls: 12, vars: 1, consts: [[1, "about"]], template: function About_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(0, "section", 0)(1, "h1");
+      __vite_ssr_import_1__.\u0275\u0275text(2, "About");
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(3, "p");
+      __vite_ssr_import_1__.\u0275\u0275text(4, "Project name: ");
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(5, "strong");
+      __vite_ssr_import_1__.\u0275\u0275text(6);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(7, "h2");
+      __vite_ssr_import_1__.\u0275\u0275text(8, "Made by");
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(9, "ul");
+      __vite_ssr_import_1__.\u0275\u0275repeaterCreate(10, About_For_11_Template, 2, 1, "li", null, __vite_ssr_import_1__.\u0275\u0275repeaterTrackByIdentity);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_1__.\u0275\u0275advance(6);
+      __vite_ssr_import_1__.\u0275\u0275textInterpolate(ctx.projectName);
+      __vite_ssr_import_1__.\u0275\u0275advance(4);
+      __vite_ssr_import_1__.\u0275\u0275repeater(ctx.authors);
+    }
+  }, styles: ["\n.about[_ngcontent-%COMP%] {\n  max-width: 500px;\n  padding: 24px;\n  border-radius: 12px;\n  background: #f4f4f8;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassMetadata(About, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [], selector: "app-about", template: '<section class="about">\n  <h1>About</h1>\n  <p>Project name: <strong>{{ projectName }}</strong></p>\n  <h2>Made by</h2>\n  <ul>\n    @for (author of authors; track author) {\n      <li>{{ author }}</li>\n    }\n  </ul>\n</section>\n', styles: ["/* src/app/components/about/about.css */\n.about {\n  max-width: 500px;\n  padding: 24px;\n  border-radius: 12px;\n  background: #f4f4f8;\n}\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassDebugInfo(About, { className: "About", filePath: "src/app/components/about/about.ts", lineNumber: 9 });
+})();
+
+
+//# debugId=6fba9a96-b4d5-51d6-8750-ea4873469d5d
+//# sourceMappingURL=chunk-MNH7XN6P.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL3JheWVuL09uZURyaXZlL0J1cmVhdS9hbmdsdWFyIHRwIHNsYWhlZGRpbmUvY2h1bmstTU5IN1hONlAuanMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3Il0sW10sWyI3Il0se30sIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;;;;;;;ACMM;AAAI;AAAY;;;;AAAZ;AAAA;;;ADEJ,IAAO,QAAP,MAAO,OAAK;EACG,cAAc;EACd,UAAU,CAAC,sBAAsB;;qCAFzC,QAAK;EAAA;+FAAL,QAAK;AAAA;ACRlB,yEAAuB;AACjB;AAAK;AACT;AAAG;AAAc;AAAQ;AAAiB,wDAAS;AACnD;AAAI;AAAO;AACX;AACE;AAGF,wDAAK;;;AANoB;AAAA;AAGvB;AAAA;;;;;kGDGS,OAAK;UANjB;sBACU,IAAE,UACD,aAAW;;;;mGAIV,OAAK;AAAA","names":[],"ignoreList":[],"sources":["src/app/components/about/about.ts","src/app/components/about/about.html"],"sourcesContent":["import { Component } from '@angular/core';\r\n\r\n@Component({\r\n  imports: [],\r\n  selector: 'app-about',\r\n  styleUrl: './about.css',\r\n  templateUrl: './about.html',\r\n})\r\nexport class About {\r\n  protected readonly projectName = 'Angular TP';\r\n  protected readonly authors = ['Rayen ben Abdelhamid'];\r\n}\r\n","<section class=\"about\">\n  <h1>About</h1>\n  <p>Project name: <strong>{{ projectName }}</strong></p>\n  <h2>Made by</h2>\n  <ul>\n    @for (author of authors; track author) {\n      <li>{{ author }}</li>\n    }\n  </ul>\n</section>\n"],"file":"/chunk-MNH7XN6P.js"}

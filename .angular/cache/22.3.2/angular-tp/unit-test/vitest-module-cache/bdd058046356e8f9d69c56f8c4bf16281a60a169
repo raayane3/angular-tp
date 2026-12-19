@@ -1,0 +1,135 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-K5KTBM7G.js", {"importedNames":["routes"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-XQYRYA5B.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink","RouterLinkActive","RouterOutlet"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+
+// src/app/app.spec.ts
+
+
+// src/app/app.ts
+
+
+
+var _c0 = () => ({ exact: true });
+var App = class _App {
+	title = (0,__vite_ssr_import_5__.signal)("Angular TP", ...ngDevMode ? [{ debugName: "title" }] : 
+	/* istanbul ignore next */
+	[]);
+	static ɵfac = function App_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _App)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_7__.ɵɵdefineComponent({
+		type: _App,
+		selectors: [["app-root"]],
+		decls: 15,
+		vars: 3,
+		consts: [
+			[1, "navbar"],
+			[1, "brand"],
+			[
+				"routerLink",
+				"/",
+				"routerLinkActive",
+				"active",
+				3,
+				"routerLinkActiveOptions"
+			],
+			[
+				"routerLink",
+				"/products",
+				"routerLinkActive",
+				"active"
+			],
+			[
+				"routerLink",
+				"/about",
+				"routerLinkActive",
+				"active"
+			],
+			[1, "content"]
+		],
+		template: function App_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_7__.ɵɵelementStart(0, "nav", 0)(1, "span", 1);
+				__vite_ssr_import_7__.ɵɵtext(2);
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelementStart(3, "ul")(4, "li")(5, "a", 2);
+				__vite_ssr_import_7__.ɵɵtext(6, "Home");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(7, "li")(8, "a", 3);
+				__vite_ssr_import_7__.ɵɵtext(9, "Products");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(10, "li")(11, "a", 4);
+				__vite_ssr_import_7__.ɵɵtext(12, "About");
+				__vite_ssr_import_7__.ɵɵelementEnd()()()();
+				__vite_ssr_import_7__.ɵɵelementStart(13, "main", 5);
+				__vite_ssr_import_7__.ɵɵelement(14, "router-outlet");
+				__vite_ssr_import_7__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_7__.ɵɵadvance(2);
+				__vite_ssr_import_7__.ɵɵtextInterpolate(ctx.title());
+				__vite_ssr_import_7__.ɵɵadvance(3);
+				__vite_ssr_import_7__.ɵɵproperty("routerLinkActiveOptions", __vite_ssr_import_7__.ɵɵpureFunction0(2, _c0));
+			}
+		},
+		dependencies: [
+			__vite_ssr_import_6__.RouterOutlet,
+			__vite_ssr_import_6__.RouterLink,
+			__vite_ssr_import_6__.RouterLinkActive
+		],
+		styles: ["\n.navbar[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0 24px;\n  height: 60px;\n  background: #1e1e2f;\n  color: #fff;\n}\n.brand[_ngcontent-%COMP%] {\n  font-weight: bold;\n  font-size: 1.2rem;\n}\n.navbar[_ngcontent-%COMP%]   ul[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 16px;\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n.navbar[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  color: #ccc;\n  text-decoration: none;\n  padding: 8px 12px;\n  border-radius: 6px;\n}\n.navbar[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:hover {\n  color: #fff;\n}\n.navbar[_ngcontent-%COMP%]   a.active[_ngcontent-%COMP%] {\n  background: #4caf50;\n  color: #fff;\n}\n.content[_ngcontent-%COMP%] {\n  padding: 24px;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassMetadata(App, [{
+		type: __vite_ssr_import_5__.Component,
+		args: [{
+			imports: [
+				__vite_ssr_import_6__.RouterOutlet,
+				__vite_ssr_import_6__.RouterLink,
+				__vite_ssr_import_6__.RouterLinkActive
+			],
+			selector: "app-root",
+			template: "<nav class=\"navbar\">\r\n  <span class=\"brand\">{{ title() }}</span>\r\n  <ul>\r\n    <li>\r\n      <a routerLink=\"/\" routerLinkActive=\"active\" [routerLinkActiveOptions]=\"{ exact: true }\">Home</a>\r\n    </li>\r\n    <li>\r\n      <a routerLink=\"/products\" routerLinkActive=\"active\">Products</a>\r\n    </li>\r\n    <li>\r\n      <a routerLink=\"/about\" routerLinkActive=\"active\">About</a>\r\n    </li>\r\n  </ul>\r\n</nav>\r\n\r\n<main class=\"content\">\r\n  <router-outlet />\r\n</main>\r\n",
+			styles: ["/* src/app/app.css */\n.navbar {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0 24px;\n  height: 60px;\n  background: #1e1e2f;\n  color: #fff;\n}\n.brand {\n  font-weight: bold;\n  font-size: 1.2rem;\n}\n.navbar ul {\n  display: flex;\n  gap: 16px;\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n.navbar a {\n  color: #ccc;\n  text-decoration: none;\n  padding: 8px 12px;\n  border-radius: 6px;\n}\n.navbar a:hover {\n  color: #fff;\n}\n.navbar a.active {\n  background: #4caf50;\n  color: #fff;\n}\n.content {\n  padding: 24px;\n}\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassDebugInfo(App, {
+		className: "App",
+		filePath: "src/app/app.ts",
+		lineNumber: 10
+	});
+})();
+// src/app/app.spec.ts
+describe("App", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_3__.TestBed.configureTestingModule({
+			imports: [App],
+			providers: [(0,__vite_ssr_import_4__.provideRouter)((0,__vite_ssr_import_0__.routes))]
+		}).compileComponents();
+	});
+	it("should create the app", () => {
+		const fixture = __vite_ssr_import_3__.TestBed.createComponent(App);
+		expect(fixture.componentInstance).toBeTruthy();
+	});
+	it("should render an About link in the navbar", async () => {
+		const fixture = __vite_ssr_import_3__.TestBed.createComponent(App);
+		await fixture.whenStable();
+		const link = fixture.nativeElement.querySelector("a[href=\"/about\"]");
+		expect(link?.textContent).toContain("About");
+	});
+});
+//# debugId=534b9e41-c508-5ba2-83ff-100b11a519a5
+//# sourceMappingURL=spec-app-app.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL3JheWVuL09uZURyaXZlL0J1cmVhdS9hbmdsdWFyIHRwIHNsYWhlZGRpbmUvc3JjL2FwcC9hcHAuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIl0se30sIi9jaHVuay1LNUtUQk03Ry5qcyIsIi9jaHVuay1YUVlSWUE1Qi5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;;AAAA;AACA;ACDA;AACA;;;;;;;;;;;;;AAQM,IAAO,MAAP,MAAO,KAAG;CACK,QAAQ,iCAAO;;;;mCADvB,MAAG;CAAA;;QAAH;EAAG;EAAA;EAAA;EAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;EAAA;EAAA;GAAA;ICThB,sBAAAA,eAAA,aAAoB;IACE,sBAAAC,OAAA;IAAa,sBAAAC,aAAA;IACjC,sBAAAF,eAAA,SAAI,SACE;IACsF,sBAAAC,OAAA;IAAI,sBAAAC,aAAA,EAAI;IAElG,sBAAAF,eAAA,SAAI;IACkD,sBAAAC,OAAA;IAAQ,sBAAAC,aAAA,EAAI;IAElE,sBAAAF,eAAA,UAAI;IAC+C,sBAAAC,OAAA;IAAK,sBAAAC,aAAA,EAAI,EACvD,EACF;IAGP,sBAAAF,eAAA;IACE,sBAAAG,UAAA;IACF,sBAAAD,aAAA;;;IAhBsB,sBAAAE,UAAA;IAAA,sBAAAC,kBAAA;IAG4B,sBAAAD,UAAA;IAAA,sBAAAE,WAAA,iDAAAC,gBAAA;;;;GDAtC;GAAc;GAAY;EAAgB;EAAA;CAAA;;;4FAKzC,KAAG;QANf;;YACU;IAAC;IAAc;IAAY;GAAgB;GAAC,UAC3C;GAAU;GAAA;EAAA;;;;6FAIT,KAAG;EAAA;EAAA;EAAA;CAAA;AAAA;;ADJhB,SAAS,aAAa;CACpB,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,GAAG;GACb,WAAW,CAAC,2CAAc,6BAAM,CAAC;EACnC,CAAC,EAAE,kBAAkB;CACvB,CAAC;CAED,GAAG,+BAA+B;EAChC,MAAM,UAAU,8BAAQ,gBAAgB,GAAG;EAC3C,OAAO,QAAQ,iBAAiB,EAAE,WAAW;CAC/C,CAAC;CAED,GAAG,6CAA6C,YAAY;EAC1D,MAAM,UAAU,8BAAQ,gBAAgB,GAAG;EAC3C,MAAM,QAAQ,WAAW;EACzB,MAAM,OAAQ,QAAQ,cAA8B,cAAc,oBAAkB;EACpF,OAAO,MAAM,WAAW,EAAE,UAAU,OAAO;CAC7C,CAAC;AACH,CAAC","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275element","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate","\\u0275\\u0275property","\\u0275\\u0275pureFunction0"],"ignoreList":[],"sources":["app.spec.ts","app.ts","app.html"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { App } from './app';\nimport { routes } from './app.routes';\n\ndescribe('App', () => {\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [App],\n      providers: [provideRouter(routes)],\n    }).compileComponents();\n  });\n\n  it('should create the app', () => {\n    const fixture = TestBed.createComponent(App);\n    expect(fixture.componentInstance).toBeTruthy();\n  });\n\n  it('should render an About link in the navbar', async () => {\n    const fixture = TestBed.createComponent(App);\n    await fixture.whenStable();\n    const link = (fixture.nativeElement as HTMLElement).querySelector('a[href=\"/about\"]');\n    expect(link?.textContent).toContain('About');\n  });\n});\n","import { Component, signal } from '@angular/core';\nimport { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';\n\n@Component({\n  imports: [RouterOutlet, RouterLink, RouterLinkActive],\n  selector: 'app-root',\n  styleUrl: './app.css',\n  templateUrl: './app.html',\n})\nexport class App {\n  protected readonly title = signal('Angular TP');\n}\n","<nav class=\"navbar\">\r\n  <span class=\"brand\">{{ title() }}</span>\r\n  <ul>\r\n    <li>\r\n      <a routerLink=\"/\" routerLinkActive=\"active\" [routerLinkActiveOptions]=\"{ exact: true }\">Home</a>\r\n    </li>\r\n    <li>\r\n      <a routerLink=\"/products\" routerLinkActive=\"active\">Products</a>\r\n    </li>\r\n    <li>\r\n      <a routerLink=\"/about\" routerLinkActive=\"active\">About</a>\r\n    </li>\r\n  </ul>\r\n</nav>\r\n\r\n<main class=\"content\">\r\n  <router-outlet />\r\n</main>\r\n"],"file":"/src/app/app.spec.ts"}
