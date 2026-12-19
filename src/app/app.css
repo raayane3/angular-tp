@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  background: #1e1e2f;
+  color: #fff;
+}
+.brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.navbar ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar a {
+  color: #ccc;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.navbar a:hover {
+  color: #fff;
+}
+.navbar a.active {
+  background: #4caf50;
+  color: #fff;
+}
+.content {
+  padding: 24px;
+}

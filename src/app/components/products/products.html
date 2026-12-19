@@ -1,0 +1,8 @@
+<h1>Products</h1>
+<ul>
+  @for (p of products; track p.id) {
+    <li>
+      {{ p.name }} — <a [routerLink]="['/products', p.id, 'edit']">Edit</a>
+    </li>
+  }
+</ul>

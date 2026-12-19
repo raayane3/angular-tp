@@ -1,0 +1,10 @@
+<section class="about">
+  <h1>About</h1>
+  <p>Project name: <strong>{{ projectName }}</strong></p>
+  <h2>Made by</h2>
+  <ul>
+    @for (author of authors; track author) {
+      <li>{{ author }}</li>
+    }
+  </ul>
+</section>

@@ -1,0 +1,19 @@
+<h1>Edit product #{{ id }}</h1>
+
+<form (ngSubmit)="save()">
+  <label>
+    Name
+    <input name="name" [(ngModel)]="name" required />
+  </label>
+  <label>
+    Price
+    <input name="price" type="number" [(ngModel)]="price" min="0" />
+  </label>
+  <button type="submit">Save</button>
+</form>
+
+@if (saved) {
+  <p class="saved">Saved: {{ name }} ({{ price }} TND)</p>
+}
+
+<a routerLink="/products">Back to products</a>
